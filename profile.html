@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+    body{
+          background:#8a8c96;
+    }
+        .topbar{
+    height:60px;
+    background:#8a8c96;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    box-shadow: inset 0 -1px rgba(255,255,255,0.4);
+}
+.logo{
+    font-size:22px;
+    font-weight:600;
+}
+.right-icons{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.avatar{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:url("https://i.pravatar.cc/100") center/cover;
+}
+
+/* Layout */
+.container{
+    display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+    width:230px;
+    background:#a2a4ac;
+    min-height:calc(100vh - 60px);
+    padding:20px 10px;
+    box-shadow:2px 0 6px rgba(0,0,0,0.2);
+}
+.topbar a{
+    text-decoration: none;
+    color: black;
+}
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+.profile img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+.menu{
+    list-style:none;
+    padding:0;
+}
+.menu li{
+    padding:12px 15px;
+    border-radius:6px;
+    margin-bottom:8px;
+    cursor:pointer;
+}
+.menu li.active,
+.menu li:hover{
+    background:linear-gradient(to right,#3c4255,#6d7d99);
+    color:white;
+}
+.main{
+    flex:1;
+    padding:25px;
+}
+.header{
+    background:#9a9da7;
+    padding:20px;
+    border-radius:8px;
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:25px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Section title */
+.section-title{
+    font-weight:600;
+    margin:20px 0 10px;
+}
+
+/* Setting Card */
+.setting{
+    background:#9a9da7;
+    border-radius:8px;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.25);
+}
+
+/* Left side */
+.left{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.icon{
+    width:40px;
+    height:40px;
+    background:#2f3542;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:18px;
+}
+
+.text-title{
+    font-weight:600;
+}
+
+.sub{
+    font-size:13px;
+    opacity:0.8;
+}
+
+/* Arrow */
+.arrow{
+    font-size:20px;
+    opacity:0.7;
+}
+
+/* Toggle */
+.switch{
+    position:relative;
+    width:45px;
+    height:24px;
+}
+
+.switch input{
+    display:none;
+}
+
+.slider{
+    position:absolute;
+    cursor:pointer;
+    background:#444;
+    border-radius:20px;
+    top:0; left:0; right:0; bottom:0;
+    transition:.3s;
+}
+
+.slider:before{
+    content:"";
+    position:absolute;
+    width:18px;
+    height:18px;
+    left:3px;
+    top:3px;
+    background:white;
+    border-radius:50%;
+    transition:.3s;
+}
+
+.switch input:checked + .slider{
+    background:#2f3542;
+}
+
+.switch input:checked + .slider:before{
+    transform:translateX(21px);
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+
+/* Right text */
+.right-text{
+    font-size:14px;
+    opacity:0.85;
+}
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#b0b2bb;
+    margin-top:30px;
+}
+.footer nav{
+    margin-bottom:10px;
+}
+.footer nav span{
+    margin:0 15px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+     <div class="topbar">
+   <a href="allog.html"> <div class="logo">🏦 SecureBank</div></a>
+    <div class="right-icons">
+      <a href="notification.html">  <img src="images/Screenshot 2026-02-13 223321.png"></a>
+        <div class="avatar">
+           <a href="profile.html"> <img src="images/Screenshot 2026-02-13 223333.png" style="border-radius: 50%;"></a>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <img src="images/Screenshot 2026-02-13 223019.png">
+            <div>Emily Carter</div>
+        </div>
+
+        <ul class="menu">
+             <a href="home.html">  <li ><img src="images/Screenshot 2026-02-13 230908.png"> Dashboard</li></a>
+          <a href="accounts.html">  <li><img src="images/Screenshot 2026-02-13 230913.png"> Accounts</li></a>
+          <a href="payments.html">  <li><img src="images/Screenshot 2026-02-13 230924.png"> Payments</li></a>
+          <a href="transaction.html"> <li><img src="images/Screenshot 2026-02-13 230930.png"> Transfers</li></a>
+          <a href="statements.html">  <li><img src="images/Screenshot 2026-02-13 230935.png"> Statements</li></a>
+          <a href="cards.html">  <li><img src="images/Screenshot 2026-02-13 230953.png"> Cards</li></a>
+          <a href="help.html">  <li style="margin-top: 150px"><img src="images/Screenshot 2026-02-13 231206.png"> Help & Support</li></a>
+          <a href="profile.html">  <li class="active"><img src="images/Screenshot 2026-02-13 231218.png"> Profile & Settings</li></a>
+        </ul>
+    </div>
+
+<div class="main">
+    <div class="header">Profile & Settings</div>
+
+<div class="section-title">Profile</div>
+
+<div class="setting">
+    <div class="left">
+        <div class="icon">👤</div>
+        <div>
+            <div class="text-title">Personal Information</div>
+            <div class="sub">Manage your personal information</div>
+        </div>
+    </div>
+    <div class="arrow">›</div>
+</div>
+
+<div class="section-title">Security</div>
+
+<div class="setting">
+    <div class="left">
+        <div class="icon">🔒</div>
+        <div>
+            <div class="text-title">Password</div>
+            <div class="sub">Change your password</div>
+        </div>
+    </div>
+    <div class="arrow">›</div>
+</div>
+
+<div class="setting">
+    <div class="left">
+        <div class="icon">🆔</div>
+        <div>
+            <div class="text-title">Biometric Authentication</div>
+            <div class="sub">Enable biometric authentication for faster login</div>
+        </div>
+    </div>
+
+    <label class="switch">
+        <input type="checkbox">
+        <span class="slider"></span>
+    </label>
+</div>
+
+<div class="section-title">Preferences</div>
+
+<div class="setting">
+    <div class="left">
+        <div class="icon">🌐</div>
+        <div>
+            <div class="text-title">Language</div>
+            <div class="sub">Select your preferred language</div>
+        </div>
+    </div>
+    <div class="right-text">English</div>
+</div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="footer">
+    <nav>
+        <span>Home</span>
+        <span>About</span>
+        <span>Features</span>
+        <span>Contact</span>
+        <span>Disclaimer: This is a mock UI</span>
+    </nav>
+    © 2026 Online Banking Mock. All rights reserved.
+</div>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SecureBank Dashboard</title>
+<style>
+    body{
+        background:#8f919c;
+    }
+    .topbar{
+    height:60px;
+    background:#8a8c96;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    box-shadow: inset 0 -1px rgba(255,255,255,0.4);
+}
+.logo{
+    font-size:22px;
+    font-weight:600;
+}
+.right-icons{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.avatar{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:url("https://i.pravatar.cc/100") center/cover;
+}
+
+/* Layout */
+.container{
+    display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+    width:230px;
+    background:#a2a4ac;
+    min-height:calc(100vh - 60px);
+    padding:20px 10px;
+    box-shadow:2px 0 6px rgba(0,0,0,0.2);
+}
+.topbar a{
+    text-decoration: none;
+    color: black;
+}
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+.profile img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+.menu{
+    list-style:none;
+    padding:0;
+}
+.menu li{
+    padding:12px 15px;
+    border-radius:6px;
+    margin-bottom:8px;
+    cursor:pointer;
+}
+.menu li.active,
+.menu li:hover{
+    background:linear-gradient(to right,#3c4255,#6d7d99);
+    color:white;
+}
+
+/* Main */
+.main{
+    flex:1;
+    padding:25px;
+}
+
+.card{
+    background:#9a9da7;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.2);
+}
+
+.banner{
+    width:100%;
+    height:200px;
+    border-radius:8px;
+    background:url("https://images.unsplash.com/photo-1554224155-6726b3ff858f")
+    center/cover;
+}
+
+.actions{
+    margin:20px 0;
+    display:flex;
+    gap:30px;
+}
+
+.btn{
+    padding:10px 18px;
+    border:none;
+    border-radius:6px;
+    background:linear-gradient(to right,#3c4255,#6d7d99);
+    color:white;
+    cursor:pointer;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+
+/* Table */
+.table-card{
+    background:#9a9da7;
+    border-radius:8px;
+    padding:15px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.2);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+th{
+    background:#3c4255;
+    color:white;
+    padding:12px;
+    text-align:left;
+}
+td{
+    padding:12px;
+    border-bottom:1px solid rgba(0,0,0,0.2);
+}
+
+/* Footer */
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#b0b2bb;
+    margin-top:30px;
+}
+.footer nav{
+    margin-bottom:10px;
+}
+.footer nav span{
+    margin:0 15px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+   <a href="allog.html"> <div class="logo">🏦 SecureBank</div></a>
+    <div class="right-icons">
+      <a href="notification.html">  <img src="images/Screenshot 2026-02-13 223321.png"></a>
+        <div class="avatar">
+           <a href="profile.html"> <img src="images/Screenshot 2026-02-13 223333.png" style="border-radius: 50%;"></a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <img src="images/Screenshot 2026-02-13 223019.png">
+            <div>Emily Carter</div>
+        </div>
+
+        <ul class="menu">
+          <a href="home.html">  <li class="active"><img src="images/Screenshot 2026-02-13 230908.png"> Dashboard</li></a>
+          <a href="accounts.html">  <li><img src="images/Screenshot 2026-02-13 230913.png"> Accounts</li></a>
+          <a href="payments.html">  <li><img src="images/Screenshot 2026-02-13 230924.png"> Payments</li></a>
+          <a href="transaction.html"> <li><img src="images/Screenshot 2026-02-13 230930.png"> Transfers</li></a>
+          <a href="statements.html">  <li><img src="images/Screenshot 2026-02-13 230935.png"> Statements</li></a>
+          <a href="cards.html">  <li><img src="images/Screenshot 2026-02-13 230953.png"> Cards</li></a>
+          <a href="help.html">  <li style="margin-top: 150px"><img src="images/Screenshot 2026-02-13 231206.png"> Help & Support</li></a>
+          <a href="profile.html">  <li><img src="images/Screenshot 2026-02-13 231218.png"> Profile & Settings</li></a>
+        </ul>
+        </ul>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+
+        <div class="card">
+            <h2>Welcome back, GAYTHIRI</h2>
+        </div>
+
+        <h3>Account Overview</h3>
+
+        <div class="card">
+            <div class="banner"></div>
+        </div>
+
+        <div class="actions">
+          <a href="send.html">  <button class="btn">Transfer Money</button></a>
+          <a href="payments.html">  <button class="btn">Pay Bills</button></a>
+          <a href="transaction.html">  <button class="btn">View Transactions</button></a>
+        </div>
+
+        <div class="table-card">
+            <h3>Recent Transactions</h3>
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Description</th>
+                    <th>Sent To</th>
+                    <th>Amount</th>
+                </tr>
+                <tr>
+                    <td>2024-01-15</td>
+                    <td>Grocery Store Purchase</td>
+                    <td>UID-1000025648695</td>
+                    <td>-$75.50</td>
+                </tr>
+                <tr>
+                    <td>2024-01-14</td>
+                    <td>Salary Deposit</td>
+                    <td>UID-1000056985008</td>
+                    <td>+$3,500.00</td>
+                </tr>
+                <tr>
+                    <td>2024-01-12</td>
+                    <td>Online Shopping</td>
+                    <td>UID-1000023564789</td>
+                    <td>-$120.00</td>
+                </tr>
+                <tr>
+                    <td>2024-01-10</td>
+                    <td>Restaurant Bill</td>
+                    <td>UID-10102356985712</td>
+                    <td>-$60.75</td>
+                </tr>
+                <tr>
+                    <td>2024-01-08</td>
+                    <td>ATM Withdrawal</td>
+                    <td>UID-100156978965423</td>
+                    <td>-$200.00</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+<div class="footer">
+    <nav>
+        <span>Home</span>
+        <span>About</span>
+        <span>Features</span>
+        <span>Contact</span>
+        <span>Disclaimer: This is a mock UI</span>
+    </nav>
+    © 2026 Online Banking Mock. All rights reserved.
+</div>
+
+</body>
+</html>

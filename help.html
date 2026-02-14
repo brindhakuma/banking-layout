@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+        background:#8f919c;
+    }
+         .topbar{
+    height:60px;
+    background:#8a8c96;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    box-shadow: inset 0 -1px rgba(255,255,255,0.4);
+}
+.logo{
+    font-size:22px;
+    font-weight:600;
+}
+.right-icons{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.avatar{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:url("https://i.pravatar.cc/100") center/cover;
+}
+
+/* Layout */
+.container{
+    display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+    width:230px;
+    background:#a2a4ac;
+    min-height:calc(100vh - 60px);
+    padding:20px 10px;
+    box-shadow:2px 0 6px rgba(0,0,0,0.2);
+}
+.topbar a{
+    text-decoration: none;
+    color: black;
+}
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+.profile img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+.menu{
+    list-style:none;
+    padding:0;
+}
+.menu li{
+    padding:12px 15px;
+    border-radius:6px;
+    margin-bottom:8px;
+    cursor:pointer;
+}
+.menu li.active,
+.menu li:hover{
+    background:linear-gradient(to right,#3c4255,#6d7d99);
+    color:white;
+}
+
+.main{
+    flex:1;
+    padding:25px;
+}
+
+.header{
+    background:#9a9da7;
+    padding:20px;
+    border-radius:8px;
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:25px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Section title */
+.section-title{
+    font-weight:600;
+    margin:20px 0 15px;
+}
+
+/* FAQ Grid */
+.faq-grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.faq-card{
+    background:#445374;
+    color:white;
+    width:200px;
+    height:90px;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:10px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.3);
+    font-size:14px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.faq-card:hover{
+    transform:translateY(-3px);
+}
+
+/* Contact box */
+.contact-box{
+    background:#9a9da7;
+    border-radius:8px;
+    padding:15px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.3);
+}
+
+/* Contact item */
+.contact-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px 10px;
+    border-bottom:1px solid rgba(255,255,255,0.4);
+}
+
+.contact-item:last-child{
+    border-bottom:none;
+}
+
+.icon{
+    width:36px;
+    height:36px;
+    border-radius:6px;
+    background:#2f3542;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:18px;
+}
+
+/* Chat Button */
+.chat-btn{
+    margin-top:10px;
+    padding:10px 18px;
+    border:none;
+    border-radius:6px;
+    background:#2f3542;
+    color:white;
+    cursor:pointer;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#b0b2bb;
+    margin-top:30px;
+}
+.footer nav{
+    margin-bottom:10px;
+}
+.footer nav span{
+    margin:0 15px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+     <div class="topbar">
+   <a href="allog.html"> <div class="logo">🏦 SecureBank</div></a>
+    <div class="right-icons">
+      <a href="notification.html">  <img src="images/Screenshot 2026-02-13 223321.png"></a>
+        <div class="avatar">
+           <a href="profile.html"> <img src="images/Screenshot 2026-02-13 223333.png" style="border-radius: 50%;"></a>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <img src="images/Screenshot 2026-02-13 223019.png">
+            <div>Emily Carter</div>
+        </div>
+
+        <ul class="menu">
+             <a href="home.html">  <li ><img src="images/Screenshot 2026-02-13 230908.png"> Dashboard</li></a>
+          <a href="accounts.html">  <li><img src="images/Screenshot 2026-02-13 230913.png"> Accounts</li></a>
+          <a href="payments.html">  <li><img src="images/Screenshot 2026-02-13 230924.png"> Payments</li></a>
+          <a href="transaction.html"> <li><img src="images/Screenshot 2026-02-13 230930.png"> Transfers</li></a>
+          <a href="statements.html">  <li><img src="images/Screenshot 2026-02-13 230935.png"> Statements</li></a>
+          <a href="cards.html">  <li><img src="images/Screenshot 2026-02-13 230953.png"> Cards</li></a>
+          <a href="help.html">  <li style="margin-top: 150px" class="active"><img src="images/Screenshot 2026-02-13 231206.png"> Help & Support</li></a>
+          <a href="profile.html">  <li><img src="images/Screenshot 2026-02-13 231218.png"> Profile & Settings</li></a>
+        </ul>
+    </div>
+
+<div class="main">
+
+    <div class="header">Help & Support</div>
+
+<div class="section-title">Frequently Asked Questions</div>
+
+<div class="faq-grid">
+
+<div class="faq-card"><img src="images/Screenshot 2026-02-13 222709.png"> How do I reset my password?</div>
+<div class="faq-card"><img src="images/Screenshot 2026-02-13 222709.png"> How can I transfer money to another account?</div>
+<div class="faq-card"><img src="images/Screenshot 2026-02-13 222709.png"> What are the fees for international transfers?</div>
+<div class="faq-card"><img src="images/Screenshot 2026-02-13 222709.png"> How do I update my personal information?</div>
+<div class="faq-card"><img src="images/Screenshot 2026-02-13 222709.png"> What should I do if I suspect fraud?</div>
+<div class="faq-card"><img src="images/Screenshot 2026-02-13 222709.png"> How do I close my account?</div>
+
+</div>
+
+<div class="section-title">Contact Support</div>
+
+<div class="contact-box">
+
+<div class="contact-item">
+<div class="icon"><img src="images/Screenshot 2026-02-13 222724.png"></div>
+<div>Call us</div>
+</div>
+
+<div class="contact-item">
+<div class="icon"><img src="images/Screenshot 2026-02-13 222730.png"></div>
+<div>Email us</div>
+</div>
+
+<div class="contact-item">
+<div class="icon"><img src="images/Screenshot 2026-02-13 222741.png"></div>
+<div>Raise a Ticket</div>
+</div>
+
+</div>
+
+<div class="section-title">Chat Support</div>
+
+<button class="chat-btn">Start Chat</button>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <div class="footer">
+    <nav>
+        <span>Home</span>
+        <span>About</span>
+        <span>Features</span>
+        <span>Contact</span>
+        <span>Disclaimer: This is a mock UI</span>
+    </nav>
+    © 2026 Online Banking Mock. All rights reserved.
+</div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Payment Success</title>
+<style>
+    body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:#8a8c96;
+  color:#333;
+}
+
+
+.navbar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:15px 40px;
+  border-bottom:1px solid #d0d2db;
+  background:#f4f5f9;
+}
+
+.navbar h2{
+  margin:0;
+  color:#3d4a63;
+}
+
+/* SUCCESS PAGE */
+.success-container{
+  text-align:center;
+  margin-top:120px;
+}
+
+.success-container h1{
+  margin-bottom:40px;
+}
+
+/* CHECK ICON */
+.check-circle{
+  width:100px;
+  height:100px;
+  margin:0 auto 30px;
+  border-radius:50%;
+  background:#ffffff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:50px;
+  color:#9aa0ad;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* TEXT */
+.success-container p{
+  color:#555;
+  margin:10px 0;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+
+/* BUTTON */
+button{
+  margin-top:40px;
+  padding:10px 22px;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+  color:white;
+  background:linear-gradient(90deg,#2f3648,#6d7fa3);
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <span class="logo">🏦</span>
+  <h2>SecureBank</h2>
+</div>
+
+<!-- SUCCESS SECTION -->
+<div class="success-container">
+
+  <h1>Payment Send Successfully</h1>
+
+  <div class="check-circle">✓</div>
+
+  <p>from Account-2326 10001 45686</p>
+  <p>To Account-2326 10001 56869</p>
+
+  <a href="beneficiary.html"> <button>Add beneficiary</button></a>
+
+</div>
+
+</body>
+</html>

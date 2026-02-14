@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SecureBank Register</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:#8a8c96;
+}
+    .container{
+  width:100%;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+.header{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:20px 40px;
+  color:#3d4a63;
+  font-weight:600;
+}
+
+.card{
+  width:500px;
+  margin:auto;
+  padding:40px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  display:flex;
+  flex-direction:column;
+}
+
+.card h1{
+  text-align:center;
+  margin-bottom:30px;
+  color:#333;
+}
+
+label{
+  margin:12px 0 6px;
+  font-size:14px;
+  color:#444;
+}
+
+input{
+  padding:14px;
+  border:none;
+  border-radius:6px;
+  background:#4e5b7a;
+  color:white;
+  outline:none;
+}
+
+input::placeholder{
+  color:#d2d6e0;
+}
+
+button{
+  margin-top:30px;
+  padding:14px;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+  color:white;
+  background:linear-gradient(90deg,#2f3648,#6d7fa3);
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+.login-text{
+  text-align:center;
+  margin-top:20px;
+  font-size:14px;
+  color:#666;
+}
+
+.login-text span{
+  color:#4e5b7a;
+  font-weight:600;
+  cursor:pointer;
+}
+  </style>
+</head>
+<body>
+  
+
+<div class="container">
+
+  <div class="header">
+    <span class="logo">🏦</span>
+    <h2>SecureBank</h2>
+  </div>
+
+  <div class="card">
+    <h1>Create your account</h1>
+
+    <label>Full name</label>
+    <input type="text" id="name" placeholder="Enter your full name">
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <label>Phone number</label>
+    <input type="tel" id="nums" placeholder="Enter your phone number">
+
+    <label>Password</label>
+    <input type="password" id="pass" placeholder="Create a password">
+
+    <label>Confirm password</label>
+    <input type="password" id="confirm" placeholder="Confirm Your password">
+
+    <a href="otp.html"> <button>Send OTP</button></a>
+
+    <p class="login-text">
+      Already have an account? <span>Log in</span>
+    </p>
+  </div>
+
+</div>
+<script>
+  const log = document.getElementById("name");
+    log.addEventListener("click",function(){
+        log.value = "gayathri"
+    })
+    const logone = document.getElementById("email");
+    logone.addEventListener("click",function(){
+        logone.value = "gayathri@12345gmail.com"
+    })
+    const logtwo = document.getElementById("nums");
+    logtwo.addEventListener("click",function(){
+        logtwo.value = "9876543210"
+    })
+    const logthree = document.getElementById("pass");
+    logthree.addEventListener("click",function(){
+        logthree.value = "12345"
+    })
+    const logfour = document.getElementById("confirm");
+    logfour.addEventListener("click",function(){
+        logfour.value = "12345"
+    })
+</script>
+</body>
+</html>

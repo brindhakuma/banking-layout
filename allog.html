@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Banking</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+   background:#8b8e99;
+  color:#2c2c2c;
+}
+
+
+.hero{
+  height:340px;
+  margin:25px;
+  border-radius:12px;
+  background:url("images/Depth 6, Frame 16.jpg") center/cover no-repeat;
+  position:relative;
+  overflow:hidden;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg, rgba(0,150,136,0.8), rgba(255,80,80,0.6));
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+
+.hero-content{
+  max-width:650px;
+  padding:20px;
+}
+
+.hero h1{
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:14px;
+  opacity:0.95;
+}
+
+/* BUTTONS */
+.buttons{
+  margin-top:20px;
+}
+
+button{
+  padding:10px 18px;
+  border:none;
+  border-radius:8px;
+  margin:5px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.dark{
+  background:#2d3446;
+  color:white;
+}
+
+.light{
+  background:#fff;
+}
+
+/* SECTIONS */
+.section{
+  margin:30px 40px;
+}
+
+.desc{
+  font-size:14px;
+  color:#555;
+}
+
+/* CARDS */
+.card-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.card{
+  background:#4d5872;
+  color:white;
+  padding:14px 18px;
+  border-radius:8px;
+  font-size:14px;
+  box-shadow:0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* CTA */
+.cta{
+  text-align:center;
+  margin:60px 20px;
+}
+
+.cta p{
+  color:#555;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  background:#dcdde3;
+  padding:30px 10px;
+  font-size:13px;
+}
+
+.links{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-bottom:15px;
+  color:#555;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .section{ margin:25px; }
+  .card-row{ justify-content:center; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay">
+    <div class="hero-content">
+      <h1>Smart, Secure & Simple Online Banking</h1>
+      <p>
+        Manage your money anytime, anywhere with our modern online banking.
+        Check balances, transfer money, pay bills, and track expenses securely.
+      </p>
+
+      <div class="buttons">
+      <a href="login.html">  <button class="dark">Log in</button></a>
+       <a href="register.html"> <button class="light">Register</button></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="section">
+<h3 style="color: white;">Why Choose Our Online Banking?</h3>
+
+<div class="card-row">
+<div class="card"><img src="images/Screenshot 2026-02-13 215805.png"> Secure Transactions</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215812.png"> Fast Transfers</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215817.png"> User-Friendly Designs</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215826.png"> Smart Dashboard</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215831.png"> 24/7 Access</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215838.png"> Mock Safe Env</div>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section class="section">
+<h3 style="color: white;">Key Features</h3>
+<p class="desc">
+Account balance overview, fund transfer, transaction history,
+bill payments, profile settings and notifications.
+</p>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+<h3 style="color: white;">How It Works</h3>
+<div class="card-row">
+<div class="card"><img src="images/Screenshot 2026-02-13 215843.png"> Create Account</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215848.png">Login</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215853.png"> Dashboard</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215856.png"> Transactions</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215900.png"> History</div>
+</div>
+</section>
+
+<section class="section">
+<h3 style="color: white;">Your security is our priority</h3>
+<p class="desc">
+Account balance overview, fund transfer, transaction history,
+bill payments, profile settings and notifications.
+</p>
+</section>
+
+<section class="section">
+<h3 style="color: white;">Clean & Powerful Dashboard</h3>
+<p class="desc">
+Account balance overview, fund transfer, transaction history,
+bill payments, profile settings and notifications.
+</p>
+</section>
+
+<section class="section">
+<h3 style="color: white;">Your security is our priority</h3>
+</section>
+
+<section class="section">
+<h3 style="color: white;">How It Works</h3>
+<div class="card-row">
+<div class="card">👤 Create Account</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215907.png"> Login</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215911.png"> Dashboard</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215920.png"> Transactions</div>
+<div class="card"><img src="images/Screenshot 2026-02-13 215926.png"> History</div>
+</div>
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+<h2 style="color: white;">Ready to Explore Online Banking?</h2>
+<p style="color: white;">Experience a modern interface designed for simplicity and security.</p>
+<div class="buttons">
+<button class="dark">Start Demo</button>
+<a href="login.html"> <button class="dark">Login Now</button></a>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="links">
+<span>Home</span>
+<span>About</span>
+<span>Features</span>
+<span>Contact</span>
+<span>Disclaimer: Mock UI</span>
+</div>
+<p>© 2026 Online Banking Mock. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

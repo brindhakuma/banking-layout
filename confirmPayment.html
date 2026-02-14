@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+      background:#8a8c96;
+    }
+    .topbar{
+    height:60px;
+    background:#8a8c96;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    box-shadow: inset 0 -1px rgba(255,255,255,0.4);
+}
+.logo{
+    font-size:22px;
+    font-weight:600;
+}
+.right-icons{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.avatar{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:url("https://i.pravatar.cc/100") center/cover;
+}
+
+/* Layout */
+.container{
+    display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+    width:230px;
+    background:#a2a4ac;
+    min-height:calc(100vh - 60px);
+    padding:20px 10px;
+    box-shadow:2px 0 6px rgba(0,0,0,0.2);
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+.profile img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+.menu{
+    list-style:none;
+    padding:0;
+}
+.menu li{
+    padding:12px 15px;
+    border-radius:6px;
+    margin-bottom:8px;
+    cursor:pointer;
+}
+.menu li.active,
+.menu li:hover{
+    background:linear-gradient(to right,#3c4255,#6d7d99);
+    color:white;
+}
+
+.main{
+    flex:1;
+    padding:25px;
+}
+
+
+.contain{
+  width:700px;
+  background:#8f919c;
+  padding:30px;
+  border-radius:12px;
+  color:white;
+}
+
+.card{
+   background:#8f919c;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:20px;
+}
+
+.label{
+  color:#bbb;
+}
+
+.bill-box{
+  display:flex;
+  gap: 15px;
+  align-items:center;
+  margin:20px 0 30px;
+}
+
+.lines{
+  display:flex;
+  gap:15px;
+}
+
+.lines div{
+  width:70px;
+  height:2px;
+  background:#aaa;
+}
+
+.success-box{
+  text-align:center;
+  margin-bottom:20px;
+}
+.topbar a{
+    text-decoration: none;
+    color: black;
+}
+.success-box h2{
+  margin-bottom:8px;
+}
+
+.success-box p{
+  color:#ccc;
+}
+
+hr{
+  border:1px solid #666;
+  margin:20px 0;
+}
+
+.info-row{
+  display:flex;
+  justify-content:space-between;
+  color:#ccc;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin-top:30px;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.dark{
+  background:#2b313c;
+  color:white;
+}
+
+.center{
+  text-align:center;
+  margin-top:20px;
+}
+
+.back{
+  background:#6d7c95;
+  color:white;
+}
+.download p{
+  font-size: 25px;
+  background-color: white;
+  width: 280px;
+  padding: 5px;
+  font-weight: 550;
+}
+
+.download{
+  padding-left: 550px;
+  margin-top: -90px;
+  display: none;
+}
+
+
+
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#b0b2bb;
+    margin-top:30px;
+}
+.footer nav{
+    margin-bottom:10px;
+}
+.footer nav span{
+    margin:0 15px;
+    cursor:pointer;
+}
+
+
+</style>
+</head>
+<body>
+    <div class="topbar">
+   <a href="allog.html"> <div class="logo">🏦 SecureBank</div></a>
+    <div class="right-icons">
+      <a href="notification.html">  <img src="images/Screenshot 2026-02-13 223321.png"></a>
+        <div class="avatar">
+           <a href="profile.html"> <img src="images/Screenshot 2026-02-13 223333.png" style="border-radius: 50%;"></a>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <img src="images/Screenshot 2026-02-13 223019.png">
+            <div>Emily Carter</div>
+        </div>
+
+        <ul class="menu">
+            <a href="home.html">  <li class="active"><img src="images/Screenshot 2026-02-13 230908.png"> Dashboard</li></a>
+          <a href="accounts.html">  <li><img src="images/Screenshot 2026-02-13 230913.png"> Accounts</li></a>
+          <a href="payments.html">  <li><img src="images/Screenshot 2026-02-13 230924.png"> Payments</li></a>
+          <a href="transaction.html"> <li><img src="images/Screenshot 2026-02-13 230930.png"> Transfers</li></a>
+          <a href="statements.html">  <li><img src="images/Screenshot 2026-02-13 230935.png"> Statements</li></a>
+          <a href="cards.html">  <li><img src="images/Screenshot 2026-02-13 230953.png"> Cards</li></a>
+          <a href="help.html">  <li style="margin-top: 150px"><img src="images/Screenshot 2026-02-13 231206.png"> Help & Support</li></a>
+          <a href="profile.html">  <li><img src="images/Screenshot 2026-02-13 231218.png"> Profile & Settings</li></a>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div class="contain">
+
+  <div class="card">
+    <h2>Bill Payments</h2>
+  </div>
+
+  <p class="label">Select a bill type</p>
+
+  <div class="bill-box">
+    <span>Electricity</span>
+    <div class="lines">
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+
+  <div class="success-box">
+    <h2>Payment Successful ✅</h2>
+    <p>Your payment has been completed successfully.</p>
+  </div>
+
+  <hr>
+
+  <div class="info-row">
+    <span>#1234567890</span>
+    <span>July 26, 2024, 10:30 AM</span>
+  </div>
+
+  <hr>
+
+  <div class="info-row">
+    <span>$150.00</span>
+    <span>Credit Card</span>
+  </div>
+
+  <div class="buttons">
+    <button class="dark" id="light">Download Invoice</button>
+    <button class="dark">Share Receipt</button>
+  </div>
+
+  <div class="center">
+    <a href="confirm.html"> <button class="back">Back to Payments</button></a>
+  </div>
+
+</div>
+    </div>
+</div>
+
+
+<div class="download" id="load">
+  <p>Download Successfully!</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="footer">
+    <nav>
+        <span>Home</span>
+        <span>About</span>
+        <span>Features</span>
+        <span>Contact</span>
+        <span>Disclaimer: This is a mock UI</span>
+    </nav>
+    © 2026 Online Banking Mock. All rights reserved.
+</div>
+<script>
+  const dark = document.getElementById("light")
+  const code = document.getElementById("load");
+  dark.addEventListener("click",function(){
+    code.style.display = "block";
+  })
+</script>
+</body>
+</html>
+    

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+        background:#8f919c;
+    }
+    
+          .topbar{
+    height:60px;
+    background:#8a8c96;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    box-shadow: inset 0 -1px rgba(255,255,255,0.4);
+}
+.logo{
+    font-size:22px;
+    font-weight:600;
+}
+.right-icons{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.avatar{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:url("https://i.pravatar.cc/100") center/cover;
+}
+
+/* Layout */
+.container{
+    display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+    width:230px;
+    background:#a2a4ac;
+    min-height:calc(100vh - 60px);
+    padding:20px 10px;
+    box-shadow:2px 0 6px rgba(0,0,0,0.2);
+}
+.topbar a{
+    text-decoration: none;
+    color: black;
+}
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+.profile img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+.menu{
+    list-style:none;
+    padding:0;
+}
+.menu li{
+    padding:12px 15px;
+    border-radius:6px;
+    margin-bottom:8px;
+    cursor:pointer;
+}
+.menu li.active,
+.menu li:hover{
+    background:linear-gradient(to right,#3c4255,#6d7d99);
+    color:white;
+}
+.main{
+    flex:1;
+    padding:25px;
+}
+
+.header{
+    background:#9a9da7;
+    padding:20px;
+    border-radius:8px;
+    font-size:22px;
+    font-weight:600;
+    box-shadow:0 3px 6px rgba(0,0,0,0.2);
+    margin-bottom:20px;
+}
+
+/* Filters */
+.filters{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+select{
+    padding:8px 12px;
+    border-radius:6px;
+    border:none;
+    background:#2f3542;
+    color:white;
+}
+
+/* Table Card */
+.table-card{
+    background:#9a9da7;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 3px 6px rgba(0,0,0,0.3);
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#445374;
+    color:white;
+}
+
+th, td{
+    padding:14px;
+    text-align:left;
+    font-size:14px;
+}
+
+tbody tr{
+    border-bottom:1px solid rgba(255,255,255,0.4);
+}
+
+tbody tr:last-child{
+    border-bottom:none;
+}
+
+.amount-negative{
+    color:#2f3542;
+}
+
+.amount-positive{
+    color:#2f3542;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#b0b2bb;
+    margin-top:30px;
+}
+.footer nav{
+    margin-bottom:10px;
+}
+.footer nav span{
+    margin:0 15px;
+    cursor:pointer;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="topbar">
+   <a href="allog.html"> <div class="logo">🏦 SecureBank</div></a>
+    <div class="right-icons">
+      <a href="notification.html">  <img src="images/Screenshot 2026-02-13 223321.png"></a>
+        <div class="avatar">
+           <a href="profile.html"> <img src="images/Screenshot 2026-02-13 223333.png" style="border-radius: 50%;"></a>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <img src="images/Screenshot 2026-02-13 223019.png">
+            <div>Emily Carter</div>
+        </div>
+
+        <ul class="menu">
+             <a href="home.html">  <li><img src="images/Screenshot 2026-02-13 230908.png"> Dashboard</li></a>
+          <a href="accounts.html">  <li><img src="images/Screenshot 2026-02-13 230913.png"> Accounts</li></a>
+          <a href="payments.html">  <li><img src="images/Screenshot 2026-02-13 230924.png"> Payments</li></a>
+          <a href="transaction.html"> <li class="active"><img src="images/Screenshot 2026-02-13 230930.png"> Transfers</li></a>
+          <a href="statements.html">  <li><img src="images/Screenshot 2026-02-13 230935.png"> Statements</li></a>
+          <a href="cards.html">  <li><img src="images/Screenshot 2026-02-13 230953.png"> Cards</li></a>
+          <a href="help.html">  <li style="margin-top: 150px"><img src="images/Screenshot 2026-02-13 231206.png"> Help & Support</li></a>
+          <a href="profile.html">  <li><img src="images/Screenshot 2026-02-13 231218.png"> Profile & Settings</li></a>
+        </ul>
+        </ul>
+    </div>
+
+    <div class="main">
+<div class="header">Transaction History</div>
+
+<div class="filters">
+    <select>
+        <option>Date range</option>
+        <option>Last 7 days</option>
+        <option>Last 30 days</option>
+        <option>This year</option>
+    </select>
+
+    <select>
+        <option>Credit / Debit</option>
+        <option>Credit</option>
+        <option>Debit</option>
+    </select>
+</div>
+
+
+<div class="table-card">
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Description</th>
+<th>Sent To</th>
+<th>Amount</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>2024-01-15</td>
+<td>Grocery Store Purchase</td>
+<td>UID-1000025648695</td>
+<td class="amount-negative">-$75.50</td>
+</tr>
+
+<tr>
+<td>2024-01-14</td>
+<td>Salary Deposit</td>
+<td>UID-10000856985698</td>
+<td class="amount-positive">+$3,500.00</td>
+</tr>
+
+<tr>
+<td>2024-01-12</td>
+<td>Online Shopping</td>
+<td>UID-10000123654789</td>
+<td class="amount-negative">-$120.00</td>
+</tr>
+
+<tr>
+<td>2024-01-10</td>
+<td>Restaurant Bill</td>
+<td>UID-101023569856712</td>
+<td class="amount-negative">-$60.75</td>
+</tr>
+
+<tr>
+<td>2024-01-08</td>
+<td>ATM Withdrawal</td>
+<td>UID-100156978965423</td>
+<td class="amount-negative">-$200.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="footer">
+    <nav>
+        <span>Home</span>
+        <span>About</span>
+        <span>Features</span>
+        <span>Contact</span>
+        <span>Disclaimer: This is a mock UI</span>
+    </nav>
+    © 2026 Online Banking Mock. All rights reserved.
+</div>
+</body>
+</html>

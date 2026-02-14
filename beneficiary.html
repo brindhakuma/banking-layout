@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Send Money</title>
+<style>
+    body{
+  margin:0;
+  background:#8a8c96;
+  font-family:Segoe UI, sans-serif;
+  color:#333;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:15px 40px;
+  border-bottom:1px solid #d0d2db;
+  background:#f4f5f9;
+}
+
+.navbar h2{
+  margin:0;
+  color:#3d4a63;
+}
+
+/* CONTAINER */
+.container{
+  width:650px;
+  margin:60px auto;
+  display:flex;
+  flex-direction:column;
+}
+
+.container h1{
+  margin-bottom:30px;
+}
+
+/* FORM */
+label{
+  margin:15px 0 6px;
+  font-size:14px;
+  color:#444;
+}
+
+input{
+  padding:14px;
+  border:none;
+  border-radius:6px;
+  background:#4e5b7a;
+  color:white;
+  outline:none;
+}
+
+/* BUTTON */
+.btn-area{
+  display:flex;
+  justify-content:flex-end;
+  margin-top:30px;
+}
+
+button{
+  padding:10px 22px;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+  color:white;
+  background:linear-gradient(90deg,#2f3648,#6d7fa3);
+  cursor:pointer;
+}
+.topbar a{
+    text-decoration: none;
+    color: black;
+}
+button:hover{
+  opacity:0.9;
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <span class="logo">🏦</span>
+  <h2>SecureBank</h2>
+</div>
+
+<!-- FORM -->
+<div class="container">
+
+  <h1>Add Beneficiary</h1>
+
+  <label>Beneficiary Name</label>
+  <input id="from" type="text">
+
+  <label>Account Number</label>
+  <input type="text" id="account">
+
+  <label>IFSC</label>
+  <input  id="amount">
+
+  <label>Bank Name</label>
+  <input type="text" id="remarks">
+
+  <div class="btn-area">
+  <a href="home.html">  <button>Saved</button></a>
+  </div>
+
+</div>
+</body>
+<script>
+
+  const tax = document.getElementById("from");
+  tax.addEventListener("click",function(){
+    tax.value = "Malika";
+  })
+  
+
+   const taxone = document.getElementById("account");
+  taxone.addEventListener("click",function(){
+    taxone.value = "1133 5587 6644 4568";
+  })
+
+   const taxtwo = document.getElementById("amount");
+  taxtwo.addEventListener("click",function(){
+    taxtwo.value = "IOB2136647785";
+  })
+
+   const taxfour = document.getElementById("remarks");
+  taxfour.addEventListener("click",function(){
+    taxfour.value = "Indian Overseas Bank";
+  })
+
+   
+</script>
+</html>

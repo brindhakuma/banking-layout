@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+        background:#8f919c;
+    }
+          .topbar{
+    height:60px;
+    background:#8a8c96;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+    box-shadow: inset 0 -1px rgba(255,255,255,0.4);
+}
+.logo{
+    font-size:22px;
+    font-weight:600;
+}
+.right-icons{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.avatar{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:url("https://i.pravatar.cc/100") center/cover;
+}
+
+/* Layout */
+.container{
+    display:flex;
+}
+.topbar a{
+    text-decoration: none;
+    color: black;
+}
+/* Sidebar */
+.sidebar{
+    width:230px;
+    background:#a2a4ac;
+    min-height:calc(100vh - 60px);
+    padding:20px 10px;
+    box-shadow:2px 0 6px rgba(0,0,0,0.2);
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+.profile img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+.menu{
+    list-style:none;
+    padding:0;
+}
+.menu li{
+    padding:12px 15px;
+    border-radius:6px;
+    margin-bottom:8px;
+    cursor:pointer;
+}
+.menu li.active,
+.menu li:hover{
+    background:linear-gradient(to right,#3c4255,#6d7d99);
+    color:white;
+}
+.main{
+    flex:1;
+    padding:25px;
+}
+
+.header{
+    background:#9a9da7;
+    padding:18px;
+    border-radius:8px;
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:20px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Section */
+.section-title{
+    font-weight:600;
+    margin:18px 0 10px;
+}
+
+/* Summary Card */
+.card{
+    background:#9a9da7;
+    border-radius:8px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 3px 6px rgba(0,0,0,0.25);
+}
+
+.summary-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    row-gap:20px;
+}
+
+.label{
+    font-size:13px;
+    opacity:0.8;
+}
+
+.value{
+    font-weight:500;
+}
+
+/* Buttons */
+.btn-group{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+button{
+    padding:8px 14px;
+    border:none;
+    border-radius:6px;
+    background:#445374;
+    color:white;
+    cursor:pointer;
+    font-size:13px;
+}
+
+button.active{
+    background:#2f3542;
+}
+
+/* Search */
+.search{
+    width:100%;
+    padding:10px;
+    border-radius:6px;
+    border:none;
+    background:#445374;
+    color:white;
+    margin:10px 0 20px;
+}
+
+/* Table */
+.table-card{
+    background:#9a9da7;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 3px 6px rgba(0,0,0,0.25);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#445374;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+    text-align:left;
+    font-size:14px;
+}
+
+tbody tr{
+    border-bottom:1px solid rgba(255,255,255,0.4);
+}
+
+/* Status badges */
+.status{
+    padding:4px 10px;
+    border-radius:6px;
+    font-size:12px;
+    color:white;
+}
+
+.completed{ background:#2f3542; }
+.pending{ background:#6d7d99; }
+
+/* Export */
+.export{
+    margin-top:20px;
+}
+
+.empty{
+    text-align:center;
+    margin-top:40px;
+    opacity:0.85;
+}
+
+.empty img{
+    width:160px;
+    margin-bottom:10px;
+}
+
+.refresh{
+    margin-top:10px;
+    background:#2f3542;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#b0b2bb;
+    margin-top:30px;
+}
+.footer nav{
+    margin-bottom:10px;
+}
+.footer nav span{
+    margin:0 15px;
+    cursor:pointer;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+
+
+</style>
+</head>
+<body>
+     <div class="topbar">
+   <a href="allog.html"> <div class="logo">🏦 SecureBank</div></a>
+    <div class="right-icons">
+      <a href="notification.html">  <img src="images/Screenshot 2026-02-13 223321.png"></a>
+        <div class="avatar">
+           <a href="profile.html"> <img src="images/Screenshot 2026-02-13 223333.png" style="border-radius: 50%;"></a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <img src="images/Screenshot 2026-02-13 223019.png">
+            <div>Emily Carter</div>
+        </div>
+
+        <ul class="menu">
+             <a href="home.html">  <li><img src="images/Screenshot 2026-02-13 230908.png"> Dashboard</li></a>
+          <a href="accounts.html">  <li><img src="images/Screenshot 2026-02-13 230913.png"> Accounts</li></a>
+          <a href="payments.html">  <li><img src="images/Screenshot 2026-02-13 230924.png"> Payments</li></a>
+          <a href="transaction.html"> <li><img src="images/Screenshot 2026-02-13 230930.png"> Transfers</li></a>
+          <a href="statements.html">  <li class="active"><img src="images/Screenshot 2026-02-13 230935.png"> Statements</li></a>
+          <a href="cards.html">  <li><img src="images/Screenshot 2026-02-13 230953.png"> Cards</li></a>
+          <a href="help.html">  <li style="margin-top: 150px"><img src="images/Screenshot 2026-02-13 231206.png"> Help & Support</li></a>
+          <a href="profile.html">  <li><img src="images/Screenshot 2026-02-13 231218.png"> Profile & Settings</li></a>
+        </ul>
+        </ul>
+    </div>
+
+    <div class="main">
+    <div class="header">Account Statement</div>
+
+<div class="section-title">Account Summary</div>
+<div class="card">
+    <div class="summary-grid">
+        <div>
+            <!-- <div class="label">Account Holder</div> -->
+            <div class="value">Sonia Carter</div>
+        </div>
+
+        <div>
+            <!-- <div class="label">Account Number</div> -->
+            <div class="value">1234567890</div>
+        </div>
+
+        <div>
+            <!-- <div class="label">Account Type</div> -->
+            <div class="value">Checking Account</div>
+        </div>
+
+        <div>
+            <!-- <div class="label">Balance</div> -->
+            <div class="value">$1,432.18</div>
+        </div>
+
+        <div>
+            <!-- <div class="label">Last Updated</div> -->
+            <div class="value">July 26, 2025</div>
+        </div>
+    </div>
+</div>
+
+<div class="section-title">Filter & Controls</div>
+
+<div class="btn-group">
+    <button>Last 7 Days</button>
+    <button class="active">Last 30 Days</button>
+    <button>Custom Date</button>
+</div>
+
+<div class="btn-group">
+    <button class="active">All</button>
+    <button>Credit</button>
+    <button>Debit</button>
+</div>
+
+<input class="search" placeholder="🔍 Search transactions">
+
+<div class="section-title">Transaction Statement</div>
+
+<div class="table-card">
+<table>
+<thead>
+<tr>
+<th>Description</th>
+<th>Amount</th>
+<th>Date</th>
+<th>Reference Number</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Grocery Shopping</td>
+<td>-$50.00</td>
+<td>2025-07-20</td>
+<td>REF123456</td>
+<td><span class="status completed">Completed</span></td>
+</tr>
+
+<tr>
+<td>Salary Deposit</td>
+<td>+$2,500.00</td>
+<td>2025-07-18</td>
+<td>REF123457</td>
+<td><span class="status completed">Completed</span></td>
+</tr>
+
+<tr>
+<td>Online Purchase</td>
+<td>-$120.00</td>
+<td>2025-07-17</td>
+<td>REF123458</td>
+<td><span class="status completed">Completed</span></td>
+</tr>
+
+<tr>
+<td>ATM Withdrawal</td>
+<td>-$200.00</td>
+<td>2025-07-16</td>
+<td>REF123459</td>
+<td><span class="status completed">Completed</span></td>
+</tr>
+
+<tr>
+<td>Pending Transfer</td>
+<td>-$300.00</td>
+<td>2025-07-15</td>
+<td>REF123460</td>
+<td><span class="status pending">Pending</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="export">
+    <div class="section-title">Download & Export</div>
+
+    <div class="btn-group">
+        <button>Download as PDF</button>
+        <button>Download as Excel</button>
+    </div>
+
+    <button>Email Statement</button>
+</div>
+
+<div class="empty">
+    <img src="images/Depth 6, Frame 0.jpg">
+    <div><strong>No Transactions Found</strong></div>
+    <small>There are no transactions matching your search criteria. Please adjust filters or try again later.</small>
+    <br>
+    <button class="refresh">Refresh</button>
+</div>
+
+    </div>
+</div>
+
+<div class="footer">
+    <nav>
+        <span>Home</span>
+        <span>About</span>
+        <span>Features</span>
+        <span>Contact</span>
+        <span>Disclaimer: This is a mock UI</span>
+    </nav>
+    © 2026 Online Banking Mock. All rights reserved.
+</div>
+
+
+
+</body>
+</html>
